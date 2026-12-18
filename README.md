@@ -7,6 +7,8 @@ Sou doutorando em Ciência, Tecnologia e Filosofia e trabalho na interseção en
 plataformas educacionais e ferramentas de produtividade com foco em impacto
 acadêmico e social.
 
+Sou formado em **Engenharia de Software, Análise de Sistemas e Gestão de TI**.
+
 🌐 [raulelgreco.com.br](https://www.raulelgreco.com.br)
 
 ---
